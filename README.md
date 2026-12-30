@@ -16,6 +16,8 @@ Five editable documents with A4 and US Letter reference PDFs. The first three ha
 
 ## What to check
 
+[Try the pagination lab](pagination-lab.md) to simulate a missing record without changing the row count. Run the Python check against all six multi-page PDFs.
+
 - **Lab notes.** Expand Results in the PDF reader’s bookmarks panel. The nested calculation should take you to the Python block. Replace the three readings and update the range yourself. The converter formats code without running it.
 - **README.** Copy the Python function into an editor. Check the indentation inside the loop. The example counts two nonempty titles.
 - **Long table.** Search for `LIB-049` in both files. It appears on page 2 of the A4 copy and page 3 of the Letter copy. The second page starts at `LIB-026` on A4 and `LIB-024` on Letter. These positions apply to the supplied text and paper sizes.
