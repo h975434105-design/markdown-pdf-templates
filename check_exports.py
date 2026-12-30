@@ -42,6 +42,17 @@ def verify_tiles(paper):
         assert len(doc) == 3
         assert all("Repeat target" in page for page in pages)
         assert re.findall(r"TILE-\d{2}", "".join(pages)) == [f"TILE-{n:02}" for n in range(1, 43)]
+        guide = (path.parent / "README.md").read_text(encoding="utf8")
+        row = next(line for line in guide.splitlines() if line.startswith("| [") and path.name in line)
+        expected = re.findall(r"(TILE-\d{2}) to (TILE-\d{2})", row)
+        actual = []
+        for number, text in enumerate(pages, 1):
+            ids = re.findall(r"TILE-\d{2}", text)
+            if not ids:
+                raise ValueError(f"{path.name}: no data on page {number}")
+            actual.append((ids[0], ids[-1]))
+        if actual != expected:
+            raise ValueError(f"{path.name}: guide says {expected}, PDF has {actual}")
         assert "TILE-30" in pages[1 if paper == "a4" else 2]
         assert len(doc[0].get_image_info()) == 4
         assert len(doc.get_toc()) == 5

@@ -10,7 +10,7 @@ Compare a first request with a repeat request for 42 simulated map tiles. The re
 
 | Reference | Page 1 | Page 2 | Page 3 |
 | --- | --- | --- | --- |
-| [A4](tile-cache-a4.pdf) | TILE-01 to TILE-05 | TILE-06 to TILE-32 | TILE-33 to TILE-42 |
+| [A4](tile-cache-a4.pdf) | TILE-01 to TILE-04 | TILE-05 to TILE-31 | TILE-32 to TILE-42 |
 | [US Letter](tile-cache-letter.pdf) | TILE-01 to TILE-03 | TILE-04 to TILE-28 | TILE-29 to TILE-42 |
 
 Look for TILE-30. It falls on page 2 of the A4 copy and page 3 of the Letter copy. Each page repeats the column headings. The final bookmark opens the reproduction notes on page 3.
