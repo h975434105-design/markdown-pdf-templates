@@ -1,6 +1,6 @@
 # Markdown templates you can check against a PDF
 
-Four editable documents with A4 and US Letter reference PDFs. The first three have built-in previews. For the playtest, save the Markdown and choose **Open .md** in the converter. The links open public examples. They contain no document uploads.
+Five editable documents with A4 and US Letter reference PDFs. The first three have built-in previews. For the playtest, save the Markdown and choose **Open .md / ZIP** in the converter. The links open public examples. They contain no document uploads.
 
 | Document | Markdown | A4 | US Letter | Edit in your browser |
 | --- | --- | --- | --- | --- |
@@ -8,6 +8,11 @@ Four editable documents with A4 and US Letter reference PDFs. The first three ha
 | README with an acceptance check | [Source](project-readme.md) | [1 page](project-readme-a4.pdf) | [1 page](project-readme-letter.pdf) | [Open README](https://branchpaper.com/markdown-to-pdf#case-readme) |
 | 52-row inventory across page breaks | [Source](long-table.md) | [2 pages](long-table-a4.pdf) | [3 pages](long-table-letter.pdf) | [Open table](https://branchpaper.com/markdown-to-pdf#case-inventory) |
 | Playtest handoff with 57 checks | [Source](playtest.md) | [3 pages](playtest-a4.pdf) | [3 pages](playtest-letter.pdf) | [Open converter](https://branchpaper.com/markdown-to-pdf) |
+| Map tile cache report with a PNG, Mermaid and math | [ZIP](tile-cache/tile-cache.zip) · [Source](tile-cache/tile-cache.md) | [3 pages](tile-cache/tile-cache-a4.pdf) | [3 pages](tile-cache/tile-cache-letter.pdf) | [Import the ZIP](https://branchpaper.com/markdown-to-pdf) |
+
+## Reproduce a report with images
+
+[Download the report ZIP](tile-cache/tile-cache.zip) and open it intact in [Markdown to PDF](https://branchpaper.com/markdown-to-pdf). Choose **Clean** and **Pages**. Find `TILE-30` on page 2 with A4, then change to Letter and find it on page 3. Check the PNG chart, both formulas and the flowchart against the [reference copies](tile-cache/README.md). In the example, a second fetch reduced total time by 69.7%. The timings are simulated so you can check the arithmetic or replace the data.
 
 ## What to check
 
@@ -47,4 +52,4 @@ The check compares the IDs in table order, looks for repeated column labels, and
 
 Use **Edit title**, replace the practice data and choose **Download PDF**. The separate Print command uses your browser’s print settings and may change pagination or bookmarks. Remote images are represented by their alternative text. Put URLs in the document text if they must appear on paper.
 
-Prepared by the BranchPaper team with AI assistance. The examples use fictional data. You can adapt the four Markdown templates for your own projects. These exports were generated in Chromium on December 30, 2026. Single-document conversion is free without an account. The optional paid batch feature is for mind maps.
+Prepared by the BranchPaper team with AI assistance. The examples use fictional data. You can adapt the five Markdown templates for your own projects. These exports were generated in Chromium on December 30, 2026. Single-document conversion is free without an account. The optional paid batch feature is for mind maps.

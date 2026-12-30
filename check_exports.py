@@ -35,7 +35,24 @@ def verify(stem, paper):
         print(f"{path.name}: {len(actual)} rows in order across {len(pages)} pages")
 
 
+def verify_tiles(paper):
+    path = ROOT / "tile-cache" / f"tile-cache-{paper}.pdf"
+    with fitz.open(path) as doc:
+        pages = [page.get_text() for page in doc]
+        assert len(doc) == 3
+        assert all("Repeat target" in page for page in pages)
+        assert re.findall(r"TILE-\d{2}", "".join(pages)) == [f"TILE-{n:02}" for n in range(1, 43)]
+        assert "TILE-30" in pages[1 if paper == "a4" else 2]
+        assert len(doc[0].get_image_info()) == 4
+        assert len(doc.get_toc()) == 5
+        assert any(link.get("uri") == "https://branchpaper.com/markdown-to-pdf"
+                   for page in doc for link in page.get_links())
+        print(f"{path.name}: 42 rows, 4 graphics, 5 bookmarks and an active link")
+
+
 if __name__ == "__main__":
+    for size in ("a4", "letter"):
+        verify_tiles(size)
     for name in ("long-table", "playtest"):
         for size in ("a4", "letter"):
             verify(name, size)
