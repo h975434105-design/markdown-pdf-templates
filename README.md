@@ -1,6 +1,6 @@
 # Markdown templates you can check against a PDF
 
-Five editable documents with A4 and US Letter reference PDFs. The first three have built-in previews. For the playtest, save the Markdown and choose **Open .md / ZIP** in the converter. The links open public examples. They contain no document uploads.
+Seven editable documents with A4 and US Letter reference PDFs. The first three have built-in previews. For the playtest, save the Markdown and choose **Open .md / ZIP** in the converter. The links open public examples. They contain no document uploads.
 
 | Document | Markdown | A4 | US Letter | Edit in your browser |
 | --- | --- | --- | --- | --- |
@@ -9,6 +9,10 @@ Five editable documents with A4 and US Letter reference PDFs. The first three ha
 | 52-row inventory across page breaks | [Source](long-table.md) | [2 pages](long-table-a4.pdf) | [3 pages](long-table-letter.pdf) | [Open table](https://branchpaper.com/markdown-to-pdf#case-inventory) |
 | Playtest handoff with 57 checks | [Source](playtest.md) | [3 pages](playtest-a4.pdf) | [3 pages](playtest-letter.pdf) | [Open converter](https://branchpaper.com/markdown-to-pdf) |
 | Map tile cache report with a PNG, Mermaid and math | [ZIP](tile-cache/tile-cache.zip) · [Source](tile-cache/tile-cache.md) | [3 pages](tile-cache/tile-cache-a4.pdf) | [3 pages](tile-cache/tile-cache-letter.pdf) | [Import the ZIP](https://branchpaper.com/markdown-to-pdf) |
+| 60 trail readings with six changes of page | [Source](trail-check/trail-audit.md) | [3 pages](trail-check/trail-audit-a4.pdf) | [3 pages](trail-check/trail-audit-letter.pdf) | [Open trail log](https://branchpaper.com/markdown-to-pdf#case-trail) |
+| One-week chart with a missing-image control | [ZIP](trail-check/field-kit.zip) | [1 page](trail-check/field-kit-a4.pdf) | [1 page](trail-check/field-kit-letter.pdf) | [Open chart](https://branchpaper.com/markdown-to-pdf#case-field) |
+
+[Two PDF checks that page counts miss](trail-check/README.md) pairs the last two examples with a Python check. Find the six records that move and compare the same report with and without its chart.
 
 ## Reproduce a report with images
 
@@ -54,4 +58,4 @@ The check compares the IDs in table order, looks for repeated column labels, and
 
 Use **Edit title**, replace the practice data and choose **Download PDF**. The separate Print command uses your browser’s print settings and may change pagination or bookmarks. Remote images are represented by their alternative text. Put URLs in the document text if they must appear on paper.
 
-Prepared by the BranchPaper team with AI assistance. The examples use fictional data. You can adapt the five Markdown templates for your own projects. These exports were generated in Chromium on December 30, 2026. Single-document conversion is free without an account. The optional paid batch feature is for mind maps.
+Prepared by the BranchPaper team with AI assistance. The examples use fictional data. You can adapt the seven Markdown templates for your own projects. These exports were generated in Chromium on December 30–31, 2026. Single-document conversion is free without an account. The optional paid batch feature is for mind maps.
