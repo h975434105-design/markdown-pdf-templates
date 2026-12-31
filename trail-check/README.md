@@ -2,7 +2,7 @@
 
 Both versions of a 60-row table have three pages. Six records change pages. Both copies of a weekly report fit on one page and say 1,005 crossings. Only one contains a chart. These small examples use fictional trail counters and can be checked without an account.
 
-[中文练习 · AI 整理报告后如何验收表格和图片](agent-handoff-zh.md)
+[How to check a Markdown report before sharing the PDF](report-handoff.md) · [中文版](agent-handoff-zh.md)
 
 ## Which rows moved?
 
