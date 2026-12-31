@@ -2,6 +2,8 @@
 
 Both versions of a 60-row table have three pages. Six records change pages. Both copies of a weekly report fit on one page and say 1,005 crossings. Only one contains a chart. These small examples use fictional trail counters and can be checked without an account.
 
+[中文练习 · AI 整理报告后如何验收表格和图片](agent-handoff-zh.md)
+
 ## Which rows moved?
 
 Open [the 60-row table in Markdown to PDF](https://branchpaper.com/markdown-to-pdf#case-trail) or save [trail-audit.md](trail-audit.md). Leave **Clean** selected, choose **Pages**, and use **Download PDF** for each paper size. Search for `TR-023` and `TR-050` in your reader. Check the header at the top of each continuation page.
