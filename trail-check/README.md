@@ -6,7 +6,7 @@ Both versions of a 60-row table have three pages. Six records change pages. Both
 
 ## Which rows moved?
 
-Open [the 60-row table in Markdown to PDF](https://branchpaper.com/markdown-to-pdf#case-trail) or save [trail-audit.md](trail-audit.md). Leave **Clean** selected, choose **Pages**, and use **Download PDF** for each paper size. Search for `TR-023` and `TR-050` in your reader. Check the header at the top of each continuation page.
+Open [the 60-row table in Markdown to PDF](https://branchpaper.com/markdown-to-pdf?utm_source=github.com&utm_medium=referral&utm_campaign=pdf_handoff&utm_content=lab_trail#case-trail) or save [trail-audit.md](trail-audit.md). Leave **Clean** selected, choose **Pages**, and use **Download PDF** for each paper size. Search for `TR-023` and `TR-050` in your reader. Check the header at the top of each continuation page.
 
 | Paper | Page 1 | Page 2 | Page 3 |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ In Letter, rows 23 and 24 moved to page 2. Rows 48 through 51 moved to page 3. T
 ## Can a one-page report lose a chart?
 
 1. In a fresh [converter](https://branchpaper.com/markdown-to-pdf) tab, open only [field-kit.md](field-kit.md). The relative reference `![Weekly station counts](images/counts.png)` names a file the browser has not received. Look for the unavailable image warning. The [text-only control](md-alone-a4.pdf) prints the alternative text.
-2. Open [field-kit.zip](field-kit.zip) intact in a fresh tab. It contains exactly that Markdown file and [images/counts.png](images/counts.png). You can also [load the complete example](https://branchpaper.com/markdown-to-pdf#case-field). Compare [A4](field-kit-a4.pdf) and [Letter](field-kit-letter.pdf). Each has one embedded image.
+2. Open [field-kit.zip](field-kit.zip) intact in a fresh tab. It contains exactly that Markdown file and [images/counts.png](images/counts.png). You can also [load the complete example](https://branchpaper.com/markdown-to-pdf?utm_source=github.com&utm_medium=referral&utm_campaign=pdf_handoff&utm_content=lab_field#case-field). Compare [A4](field-kit-a4.pdf) and [Letter](field-kit-letter.pdf). Each has one embedded image.
 3. Cross-check the chart with the first seven days of the table. Alder has 338 crossings, Birch 335 and Cedar 332. Their sum is 1,005. The number is still there in the control, so searching for it alone would miss the problem.
 
 ## Check all five files in Python

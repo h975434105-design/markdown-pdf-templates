@@ -2,6 +2,13 @@
 
 Seven editable documents with A4 and US Letter reference PDFs. The first three have built-in previews. For the playtest, save the Markdown and choose **Open .md / ZIP** in the converter. The links open public examples. They contain no document uploads.
 
+## Try one edit before you download
+
+Open the [60-row log](https://branchpaper.com/markdown-to-pdf?utm_source=github.com&utm_medium=referral&utm_campaign=pdf_handoff&utm_content=intro_trail#case-trail) or the [one-page chart](https://branchpaper.com/markdown-to-pdf?utm_source=github.com&utm_medium=referral&utm_campaign=pdf_handoff&utm_content=intro_field#case-field) in a fresh tab. Select **Edit title**, type `Willow field audit`, then choose **Download PDF**. Search the PDF for the new title to check that you have your own copy.
+
+- **Check the table.** Find `TR-060` on the last page. Switch from A4 to US Letter and see where `TR-023` moves.
+- **Check the chart.** Look for a bar for each station (Alder, Birch and Cedar). A text search for the total can pass even when the image is missing.
+
 | Document | Markdown | A4 | US Letter | Edit in your browser |
 | --- | --- | --- | --- | --- |
 | Lab meeting notes with data and Python | [Source](lab-notes.md) | [1 page](lab-notes-a4.pdf) | [1 page](lab-notes-letter.pdf) | [Open lab notes](https://branchpaper.com/markdown-to-pdf#case-lab) |
@@ -9,8 +16,8 @@ Seven editable documents with A4 and US Letter reference PDFs. The first three h
 | 52-row inventory across page breaks | [Source](long-table.md) | [2 pages](long-table-a4.pdf) | [3 pages](long-table-letter.pdf) | [Open table](https://branchpaper.com/markdown-to-pdf#case-inventory) |
 | Playtest handoff with 57 checks | [Source](playtest.md) | [3 pages](playtest-a4.pdf) | [3 pages](playtest-letter.pdf) | [Open converter](https://branchpaper.com/markdown-to-pdf) |
 | Map tile cache report with a PNG, Mermaid and math | [ZIP](tile-cache/tile-cache.zip) · [Source](tile-cache/tile-cache.md) | [3 pages](tile-cache/tile-cache-a4.pdf) | [3 pages](tile-cache/tile-cache-letter.pdf) | [Import the ZIP](https://branchpaper.com/markdown-to-pdf) |
-| 60 trail readings with six changes of page | [Source](trail-check/trail-audit.md) | [3 pages](trail-check/trail-audit-a4.pdf) | [3 pages](trail-check/trail-audit-letter.pdf) | [Open trail log](https://branchpaper.com/markdown-to-pdf#case-trail) |
-| One-week chart with a missing-image control | [ZIP](trail-check/field-kit.zip) | [1 page](trail-check/field-kit-a4.pdf) | [1 page](trail-check/field-kit-letter.pdf) | [Open chart](https://branchpaper.com/markdown-to-pdf#case-field) |
+| 60 trail readings with six changes of page | [Source](trail-check/trail-audit.md) | [3 pages](trail-check/trail-audit-a4.pdf) | [3 pages](trail-check/trail-audit-letter.pdf) | [Open trail log](https://branchpaper.com/markdown-to-pdf?utm_source=github.com&utm_medium=referral&utm_campaign=pdf_handoff&utm_content=index_trail#case-trail) |
+| One-week chart with a missing-image control | [ZIP](trail-check/field-kit.zip) | [1 page](trail-check/field-kit-a4.pdf) | [1 page](trail-check/field-kit-letter.pdf) | [Open chart](https://branchpaper.com/markdown-to-pdf?utm_source=github.com&utm_medium=referral&utm_campaign=pdf_handoff&utm_content=index_field#case-field) |
 
 [Two PDF checks that page counts miss](trail-check/README.md) pairs the last two examples with a Python check. Find the six records that move and compare the same report with and without its chart.
 

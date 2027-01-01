@@ -37,9 +37,9 @@ For the first week, three stations times seven days gives 21 readings. Check 338
 
 ## Separate a change of page from a change of data
 
-[Open the 60-row log](https://branchpaper.com/markdown-to-pdf#case-trail), use **Clean** and **Pages**, and download A4 and Letter PDFs. Search for TR-023. It moves from page one to page two. TR-050 goes from page two to page three. Six rows move, yet the IDs and values match in order.
+[Open the 60-row log](https://branchpaper.com/markdown-to-pdf?utm_source=github.com&utm_medium=referral&utm_campaign=pdf_handoff&utm_content=handoff_trail#case-trail), use **Clean** and **Pages**, and download A4 and Letter PDFs. Search for TR-023. It moves from page one to page two. TR-050 goes from page two to page three. Six rows move, yet the IDs and values match in order.
 
-For the second test, open [Markdown to PDF](https://branchpaper.com/markdown-to-pdf) in two fresh tabs. Select [the document alone](field-kit.md) in one tab and the complete ZIP in the other. The missing-image warning in the first tab matters. Both exports still fit on one page. Both contain the total. Only the second includes the chart.
+For the second test, [preview the complete chart](https://branchpaper.com/markdown-to-pdf?utm_source=github.com&utm_medium=referral&utm_campaign=pdf_handoff&utm_content=handoff_field#case-field) as a reference. Then open [Markdown to PDF](https://branchpaper.com/markdown-to-pdf) in two fresh tabs. Select [the document alone](field-kit.md) in one tab and the complete ZIP in the other. The missing-image warning in the first tab matters. Both exports still fit on one page. Both contain the total. Only the second includes the chart.
 
 | Check | Reference pair | Evidence |
 | --- | --- | --- |
